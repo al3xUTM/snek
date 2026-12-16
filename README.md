@@ -3,30 +3,32 @@ A simple game of snake, made in C.
 
 # Features
 **Controls**\
-Main menu:\
+Main menu:
 > Up/Down - navigate the menu\
 > Left/Right - change the speed from normal to FAST or the other way around\
-> Enter - start the game\
-In game:\
+> Enter - start the game
+
+In game:
 > Arrow keys - move the snek, you cannot turn 180 degrees\
-> P - pause the game\
-Gameover screen:\
+> P - pause the game
+
+Gameover screen:
 > Enter - back to main menu\
-> R - quick restart in your current mode\
+> R - quick restart in your current mode
 
 **Collision**\
 Snake will collide with screen borders rather than pass through them.\
-The snake will also collide with it's own tail (obviously!).\
+The snake will also collide with it's own tail (obviously!).
 
 **Difficulty**\
 Your starting speed is slow, but it increases when you eat food and increase your score.\
 The speed increases at **5**, **10** and **20** score.\
-Playing in FAST mode will set your starting speed beyond the maximum you can get in normal mode. It will not increase further.\
+Playing in FAST mode will set your starting speed beyond the maximum you can get in normal mode. It will not increase further.
 
 **High Scores**\
-Once you achieve a high score, it is saved as a Hiscore.snake file in the same directory as the executable, and the number in the main menu is updated.\
+Once you achieve a high score, it is saved as a Hiscore.snake file in the same directory as the executable, and the number in the main menu is updated.
 
-# Tests\
+# Tests
 
 | | |
 |:---|:---|
