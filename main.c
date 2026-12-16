@@ -3,6 +3,8 @@
 #include <time.h>
 #include "cmake-build-debug/_deps/raylib-src/src/raylib.h"
 
+#include "leak.h"
+
 const Color red = {.r = 255, .g = 0, .b = 0, .a = 255};
 const Color green = {.r = 0, .g = 255, .b = 0, .a = 255};
 const Color yellow = {.r = 255, .g = 255, .b = 0, .a = 255};
